@@ -1,7 +1,6 @@
 class Song:
     """A song in the music library. Library-wide statistics are kept on the class."""
 
-    # Class attributes are shared by every Song, so they describe the whole library
     count = 0
     genres = []
     artists = []
