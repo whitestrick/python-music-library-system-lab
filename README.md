@@ -65,3 +65,9 @@ print(Song.artists_count)   # {'Beyonce': 2, 'Jay Z': 1}
 | `add_to_artists_count(artist)` | Adds one to the artist, or starts it at 1 |
 
 ## Project structure
+
+```
+lib/song.py                 the Song class
+lib/testing/song_test.py    the tests
+docs/                       README screenshot
+```
